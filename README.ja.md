@@ -166,6 +166,10 @@ pyxel-x68k の
 何をどう確かめたか、確かめていないことは [CHECKED.md](CHECKED.md)
 （英語）に書いてあります。本物の X68000 とは比べていません。
 
+## AI の使い方
+
+Dope OS を見て思いついたのも、どういう物にするかを書いたのも、ゲームを遊んで写真を撮って選んだのも haruka_apps です。プログラムと測定は AI が行いました。1 つの AI が最初の版を作り、Claude が点検して、間違いを直し、ディスクを取り出す道具とページを書きました。DEEPER とエミュレーター（[esp32-x68k](https://github.com/harukaappscreate/esp32-x68k)）も、haruka_apps が AI の助けを借りて作った物です。声のもとになった声も、AI で作った物です。くわしくは [THIRD_PARTY.md](THIRD_PARTY.md)（英語）にあります。
+
 ## ライセンス
 
 この作品のために書いた部分は [MIT](LICENSE) です。フォントは

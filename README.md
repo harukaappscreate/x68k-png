@@ -163,6 +163,10 @@ thanks.
 [CHECKED.md](CHECKED.md) says what was checked, how, and what was not.
 It was not compared with a real X68000.
 
+## How AI was used
+
+haruka_apps had the idea after seeing Dope OS, wrote down what it should be, played the game, and took and chose the photo. AIs wrote the program and did the measuring: one made the first version, and Claude checked it, corrected mistakes, and wrote the tool that takes the disk out and the page. DEEPER and the emulator, [esp32-x68k](https://github.com/harukaappscreate/esp32-x68k), were made by haruka_apps with the help of AI, too, and the voice comes from a voice made with AI: [THIRD_PARTY.md](THIRD_PARTY.md).
+
 ## License
 
 The parts written for this project are [MIT](LICENSE). The font is in
