@@ -23,8 +23,8 @@
   FM音源だけで作った声です。
 - 確かめたブラウザ：作者が Mac の Safari で、前の版の写真から始めて遊び、
   この写真を撮りました。前の版は、Mac の Chrome でも動きました。この
-  ファイルそのものは、Linux の Chrome で、試験のプログラムが開いて
-  確かめました。Firefox、Windows、スマホでは試していません。
+  ファイルそのものは、Mac の Safari で動き、Linux の Chrome でも、試験の
+  プログラムが開いて確かめました。Firefox、Windows、スマホでは試していません。
   くわしくは [CHECKED.md](CHECKED.md)（英語）にあります。
 
 ## 遊び方

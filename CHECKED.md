@@ -28,18 +28,18 @@ Adopted 2026-12-30 from a photo the author took while playing (the last flight o
 | Size | Counted | See the top. 1 MB is not reached |
 | In a real browser, opened as a file | Chrome for Linux, without a graphics chip, `file://…/deeper.html`, by a test program (Puppeteer) | Ready after 0.4 seconds; the picture before the click has the same dots as the PNG; no strange letters from the bytes of the PNG; a click starts it, with sound; the arrow keys steer; the button for a photo saves a PNG that works. The page draws 56 to 59 times a second. The sound had one short gap in 4 seconds on that slow computer |
 | The page of the project (`index.html`) | Chrome for Linux, from a local server, at the width of a desktop and of a phone, in English and Japanese, by a test program | The button changes `.png` to `.html`, the same `deeper.html` opens inside the page and starts with a click. Nothing is wider than the screen. A real phone was not tried |
+| Through GitHub and back | After the first upload (`efbe90d`), a fresh clone was compared with the files that were uploaded, and the files that the public page sends were compared by SHA-256 | All 61 files are the same. `deeper.png` and `deeper.html` from the public page have the sum at the top of this file |
 | It does not talk to the outside | Read the page: no outside address, no external reference. In Chrome, all requests were listed while it ran, and a test then tried a fetch, a picture and a WebSocket to an outside address from inside the page | Only the file itself was asked for. All three tries were refused by the rule in the page (`connect-src 'none'`, `default-src 'none'`). **Until 2026-12-30 this rule did nothing:** it stood in the body of the page, and browsers take it from the head only. The script now puts it there. The pictures that were made before, the photo as it was taken among them, do not have a rule that works; they made no connections either |
 
 ## Not checked
 
-- This very file in Safari, or by hand in any browser: see the table at
-  the end. Firefox and Edge have not opened it at all.
+- This very file by hand in Chrome: see the table at the end. Firefox
+  and Edge have not opened it at all.
 - The touch pad and a gamepad.
 - Phones (Android and iOS), including renaming the file there and
   opening it in a mobile browser.
 - Renaming steps on Windows, macOS, Android and iOS as a reader would
   take them.
-- A round trip through GitHub (upload, download, bytes unchanged).
 - Posting the picture to X or a similar service and downloading it
   back: that the inside is stripped there is expected from how such
   services rewrite pictures, but it was not tried with this file.
@@ -55,11 +55,13 @@ Adopted 2026-12-30 from a photo the author took while playing (the last flight o
 
 ## Checked by hand (author)
 
-"–" means that nothing was noted. None of these files is the present
-`deeper.png`: it was made afterwards, from the photo in the second row.
+"–" means that nothing was noted. The files of the first three rows are
+older than the present `deeper.png`, which was made from the photo in the
+second row. The last row is the present file.
 
 | Date (Japan) | Browser | File | What happened |
 |---|---|---|---|
 | 2026-12-30, before 05:12 | Safari on a Mac | an earlier build, before the file was made again at 05:12. Its size and sum were not kept | the renamed file opened, and could be played by hand |
 | 2026-12-30, 05:20 to 05:31 | Safari on a Mac | the build of 05:12, with a scene of the first stage: 934,882 bytes, SHA-256 `8f437cf28b03229ce1be8cfbc19ecad89998729cb8fdf1dc3f6822aa418071db` | it ran and could be played to the end of the game. Three photos were taken with the button, in the second stage, at GET OUT!, and at the title after it. All three pass `tools/verify_embedded.mjs` or its checks of the picture and the moment. The one at GET OUT! became `deeper.png` |
 | 2026-12-30, 05:22 | Chrome on a Mac | the same build of 05:12 | it ran. Sound, keys: – |
+| 2026-12-30, 05:57 | Safari on a Mac | the present file, SHA-256 `f2ed59b1…`, after it was published | it worked. Sound, keys: – |

@@ -23,8 +23,8 @@ The pictured moment is the last flight out, just after the core was destroyed, w
   (Please get out!), made by the FM sound chip alone.
 - Browsers: the author played the game in Safari on a Mac, starting from an
   earlier picture like this one, and took this photo there. The earlier
-  picture also ran in Chrome on a Mac. This file itself was opened in Chrome
-  for Linux by a test program. Firefox, Windows and phones were not tried.
+  picture also ran in Chrome on a Mac. This file itself worked in Safari
+  on a Mac, and a test program opened it in Chrome for Linux. Firefox, Windows and phones were not tried.
   [CHECKED.md](CHECKED.md) has the details.
 
 ## How to play it
