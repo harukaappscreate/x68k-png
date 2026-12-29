@@ -1,0 +1,13 @@
+[package]
+name = "x68k-wasm"
+description = "X68000 machine as a no-import WebAssembly module"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+x68k-core = { path = "../x68k-core" }

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>x68k-png (unofficial): a screenshot that you can play</title>
+    <meta name="description" content="A PNG of an X68000 game. Change the end of its name to .html, open it in a browser, and the game goes on from that moment." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://harukaappscreate.github.io/x68k-png/" />
+    <meta property="og:title" content="x68k-png: a screenshot that you can play" />
+    <meta property="og:description" content="Change the end of its name from .png to .html, and the X68000 game in the picture goes on." />
+    <meta property="og:image" content="https://harukaappscreate.github.io/x68k-png/images/card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="images/icon.png" />
+    <style>
+      :root { --night: #1b0f12; --rust: #3a1c17; --lamp: #ffb84d; --cream: #fff3d6; --quiet: #d9b99b; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--night); color: var(--cream); font: 17px/1.7 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+      main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+      a { color: var(--lamp); }
+      h1 { margin: 0 0 4px; font-size: clamp(28px, 6vw, 44px); line-height: 1.15; letter-spacing: -.01em; text-wrap: balance; }
+      h2 { margin: 44px 0 8px; font-size: 21px; }
+      p { margin: 0 0 14px; }
+      .lead { color: var(--quiet); max-width: 34em; }
+      #stage { position: relative; margin: 26px 0 0; background: #000; border: 1px solid var(--rust); }
+      #stage img { display: block; width: 100%; max-width: max(256px, calc(100vh - 330px)); height: auto; margin: 0 auto; image-rendering: pixelated; }
+      #stage iframe { display: block; width: 100%; height: min(980px, 92vh); border: 0; background: #111; }
+      /* The name of the file, and its end as something to change */
+      #name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; padding: 14px 16px; background: var(--rust); font: 600 22px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+      #end { font: inherit; color: var(--night); background: var(--lamp); border: 0; border-radius: 4px; padding: 6px 12px; margin-left: 2px; min-height: 44px; cursor: pointer; }
+      #hint { font: 15px/1.5 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; color: var(--cream); margin-left: 14px; }
+      .button { display: inline-block; padding: 10px 18px; border: 1px solid var(--lamp); border-radius: 4px; text-decoration: none; min-height: 44px; }
+      ol { padding-left: 1.4em; margin: 0 0 16px; }
+      li { margin: 0 0 6px; }
+      code, pre { font: 15px/1.6 ui-monospace, Menlo, Consolas, monospace; }
+      pre { overflow-x: auto; background: #120a0c; padding: 12px 14px; margin: 0 0 14px; }
+      #language { position: absolute; top: 14px; right: 14px; font: inherit; font-size: 15px; color: var(--cream); background: none; border: 1px solid var(--rust); border-radius: 4px; padding: 6px 12px; min-height: 40px; cursor: pointer; }
+      footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rust); color: var(--quiet); font-size: 15px; }
+      :is(a, button):focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
+      html[lang="en"] .ja, html[lang="ja"] .en { display: none; }
+      @media (max-width: 560px) { main { padding-top: 64px; } #hint { margin: 6px 0 0; width: 100%; } }
+    </style>
+  </head>
+  <body>
+    <button type="button" id="language" lang="ja">日本語</button>
+    <main>
+      <h1><span class="en">A screenshot that you can play</span><span class="ja">遊べるスクリーンショット</span></h1>
+      <p class="lead en">This is one PNG file of a game for the X68000, a Japanese computer of 1987. The computer and the game are in it, too. Change the end of its name, and the game goes on from this moment.</p>
+      <p class="lead ja">1987 年のパソコン X68000 のゲームを撮った、1 枚の PNG ファイルです。中に、パソコンとゲームも入っています。名前の終わりを変えると、この瞬間の続きが始まります。</p>
+      <div id="stage"><img src="deeper.png" width="256" height="256" alt="DEEPER: a small ship flies out through a burning tunnel. GET OUT! is on the screen." /></div>
+      <div id="name">
+        <span>deeper</span><button type="button" id="end" aria-describedby="hint">.png</button>
+        <span id="hint"></span>
+      </div>
+
+      <h2><span class="en">Do it with the real file</span><span class="ja">本物のファイルでやってみる</span></h2>
+      <ol class="en">
+        <li>Save the picture: <a class="button" href="deeper.png" download>deeper.png</a></li>
+        <li>Change <code>.png</code> to <code>.html</code> at the end of its name. On Windows, turn on file name extensions in the Explorer first.</li>
+        <li>Open it in a browser and click the picture. Sound comes with the click.</li>
+      </ol>
+      <ol class="ja">
+        <li>絵を保存します：<a class="button" href="deeper.png" download>deeper.png</a></li>
+        <li>名前の終わりの <code>.png</code> を <code>.html</code> に変えます。Windows では、先にエクスプローラーで「ファイル名拡張子」を表示してください。</li>
+        <li>ブラウザで開いて、絵をクリックします。音が出ます。</li>
+      </ol>
+      <p class="en">Cursor keys, Z and X, a gamepad or the buttons on the screen. “Take a photo” makes a new PNG of the moment you are at, and that one can be played in the same way.</p>
+      <p class="ja">操作は、カーソルキーと Z・X、ゲームパッド、画面のボタン。「写真を撮る」を押すと、いまの瞬間の新しい PNG ができて、それも同じように遊べます。</p>
+      <p class="en">A picture that was posted on X or a similar service does not work: the service makes it anew, and what is inside gets lost.</p>
+      <p class="ja">X などに貼った絵では動きません。サービスが絵を作り直して、中身が消えるためです。</p>
+
+      <h2><span class="en">Should you open such a file?</span><span class="ja">こういうファイルを開いて大丈夫？</span></h2>
+      <p class="en">It is right to be careful. A file that you rename to <code>.html</code> is a program. This one makes no connections, and what is in it can be looked at without running it:</p>
+      <p class="ja">用心するのが正しいです。<code>.html</code> に変えたファイルは、プログラムです。このファイルはどこへも接続しません。動かさなくても、中を確かめられます。</p>
+      <pre>python3 tools/extract_disk.py deeper.png</pre>
+      <p class="en">It takes the disk of the X68000 out of the picture and compares it with the public one. The tool, the source of everything, and what was tested are on <a href="https://github.com/harukaappscreate/x68k-png">GitHub</a>.</p>
+      <p class="ja">絵の中から X68000 のディスクを取り出して、公開している物と同じか答えます。この道具と、すべてのソースと、試したことは <a href="https://github.com/harukaappscreate/x68k-png">GitHub</a> にあります。</p>
+
+      <footer>
+        <p class="en"><strong>Unofficial hobby project</strong> by haruka_apps, not connected with or endorsed by Sharp. X68000 is a product name of Sharp. No ROM and no system software of Sharp is in it. No warranty. Games in pictures have been made before; <a href="https://github.com/harukaappscreate/x68k-png#earlier-work-of-this-kind">the README</a> names some of them.</p>
+        <p class="ja">haruka_apps による<strong>個人の非公式な作品</strong>です。シャープとは関係がなく、承認も受けていません。X68000 はシャープの製品名です。シャープの ROM と OS は入っていません。無保証です。絵にゲームを入れた先輩たちの作品は、<a href="https://github.com/harukaappscreate/x68k-png/blob/main/README.ja.md">README</a> に書きました。</p>
+      </footer>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id), picture = $("stage").innerHTML;
+      const TEXT = {
+        en: { other: "日本語", png: "← Press here to change the end of the name", html: "Now it is a page. Click the picture to play, with sound" },
+        ja: { other: "English", png: "← ここを押すと、名前の終わりが変わります", html: "ページになりました。絵をクリックすると、音つきで動きます" },
+      };
+      let page = false;
+      function show() { const t = TEXT[document.documentElement.lang]; $("end").textContent = page ? ".html" : ".png"; $("hint").textContent = page ? t.html : t.png; $("language").textContent = t.other; $("language").lang = document.documentElement.lang === "en" ? "ja" : "en"; }
+      $("end").addEventListener("click", () => {
+        page = !page;
+        $("stage").innerHTML = page ? '<iframe src="deeper.html" title="deeper.html" allow="autoplay; gamepad"></iframe>' : picture;
+        show();
+      });
+      $("language").addEventListener("click", () => {
+        document.documentElement.lang = document.documentElement.lang === "en" ? "ja" : "en";
+        try { localStorage.setItem("x68k-png-language", document.documentElement.lang); } catch { /* A private window may forget it */ }
+        show();
+      });
+      try { if (localStorage.getItem("x68k-png-language") === "ja") document.documentElement.lang = "ja"; } catch { /* Then in English */ }
+      show();
+    </script>
+  </body>
+</html>
